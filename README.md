@@ -56,4 +56,5 @@
 
 ## 4. Структура репозитория и воспроизведение
 * `HW4_Superconductivity_Prediction.ipynb` — основной Jupyter Notebook с кодом, визуализациями, сравнением на `KFold` и `GroupKFold`, выводами и скриншотом лидерборда.
+* `submission.csv` — итоговый файл предсказаний взвешенного ансамбля для тестовой выборки (`4 253` строки, колонки `index,critical_temp`), отправленный на Kaggle.
 * **Воспроизведение:** для повторного запуска необходимы данные соревнования `superconductivity-prediction-2026` в директории `/kaggle/input/competitions/superconductivity-prediction-2026/` и стандартные библиотеки Python (`numpy`, `pandas`, `scikit-learn`, `matplotlib`, `seaborn`).
